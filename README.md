@@ -2,8 +2,7 @@
 
 A focused exploration of **static vs dynamic dispatch**, **trait objects**, and **fat pointers** in Rust. Built while studying how the compiler represents and calls trait-based code.
 
-Inspired by:
-Crust of Rust: Dispatch and Fat Pointers — https://www.youtube.com/watch?v=rAl-9HwD858&list=PLqbS7AVVErFiWDOAVrPt7aYmnuuOLYvOa&index=3
+Notes from [Crust of Rust: Dispatch and Fat Pointers](https://www.youtube.com/watch?v=xcygqF5LVmM&list=PLqbS7AVVErFiWDOAVrPt7aYmnuuOLYvOa&index=10)
 
 ---
 
